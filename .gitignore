@@ -1,0 +1,6 @@
+
+__pycache__/
+*.pyc
+
+taxi_env/
+qtable7x7.pkl
